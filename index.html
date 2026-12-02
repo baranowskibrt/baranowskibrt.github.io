@@ -71,6 +71,9 @@
     .pub-authors{margin:.2rem 0;} .pub-venue{color:var(--muted);font-style:italic;}
     .badge-oral{display:inline-block;margin-left:.4rem;padding:.05rem .5rem;background:var(--accent);color:#fff;border-radius:999px;font-size:.72rem;font-weight:700;font-style:normal;vertical-align:middle;}
     .pub-links{margin-top:.35rem;font-size:.95rem;}
+    h3.pub-group{display:flex;align-items:center;gap:.8rem;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin:1.8rem 0 -.5rem;}
+    h3.pub-group::after{content:"";flex:1;height:1px;background:var(--line);}
+    .pub-authors .me{font-weight:700;color:var(--fg);}
     details.bib{margin-top:.5rem;} details.bib summary{cursor:pointer;color:var(--muted);font-size:.9rem;width:max-content;}
     details.bib pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;overflow-x:auto;font-size:.82rem;line-height:1.5;margin:.5rem 0 0;}
     .toggle{position:fixed;top:1rem;right:1rem;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;font-size:1rem;z-index:5;}
@@ -118,6 +121,7 @@
       <li><span class="date">Nov 2025</span><span><b>ConeGS</b> preprint on arXiv, accepted as an Oral at 3DV 2026.</span></li>
     </ul>
     <h2>Publications</h2>
+    <h3 class="pub-group">First author</h3>
           <article class="pub">
         <div class="thumb">
           <img src="assets/vid/onecanvas_poster.jpg" alt="OneCanvas">
@@ -129,7 +133,7 @@
         </div>
         <div class="pub-body">
           <div class="pub-title"><a href="https://baranowskibrt.github.io/onecanvas/" target="_blank" rel="noopener">OneCanvas: 3D Scene Understanding via Panoramic Reprojection</a></div>
-          <div class="pub-authors">Bartłomiej Baranowski, <a href="https://daveredrum.github.io/" target="_blank" rel="noopener">Dave Zhenyu Chen</a>, <a href="https://niessnerlab.org/members/matthias_niessner/profile.html" target="_blank" rel="noopener">Matthias Nießner</a></div>
+          <div class="pub-authors"><span class="me">Bartłomiej Baranowski</span>, <a href="https://daveredrum.github.io/" target="_blank" rel="noopener">Dave Zhenyu Chen</a>, <a href="https://niessnerlab.org/members/matthias_niessner/profile.html" target="_blank" rel="noopener">Matthias Nießner</a></div>
           <div class="pub-venue">Conference on Neural Information Processing Systems (NeurIPS), 2026 <span class="badge-oral">Spotlight</span></div>
           <div class="pub-links"><a href="https://baranowskibrt.github.io/onecanvas/" target="_blank" rel="noopener">Project Page</a> · <a href="https://arxiv.org/pdf/2606.19253" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/baranowskibrt/onecanvas" target="_blank" rel="noopener">Code</a></div>
         </div>
@@ -151,9 +155,27 @@
         </div>
         <div class="pub-body">
           <div class="pub-title"><a href="https://baranowskibrt.github.io/conegs/" target="_blank" rel="noopener">ConeGS: Error-Guided Densification Using Pixel Cones for Improved Reconstruction with Fewer Primitives</a></div>
-          <div class="pub-authors">Bartłomiej Baranowski, <a href="https://s-esposito.github.io/" target="_blank" rel="noopener">Stefano Esposito</a>, <a href="https://patriciagschossmann.github.io/" target="_blank" rel="noopener">Patricia Gschoßmann</a>, <a href="https://apchenstu.github.io/" target="_blank" rel="noopener">Anpei Chen</a>, <a href="https://www.cvlibs.net/" target="_blank" rel="noopener">Andreas Geiger</a></div>
+          <div class="pub-authors"><span class="me">Bartłomiej Baranowski</span>, <a href="https://s-esposito.github.io/" target="_blank" rel="noopener">Stefano Esposito</a>, <a href="https://patriciagschossmann.github.io/" target="_blank" rel="noopener">Patricia Gschoßmann</a>, <a href="https://apchenstu.github.io/" target="_blank" rel="noopener">Anpei Chen</a>, <a href="https://www.cvlibs.net/" target="_blank" rel="noopener">Andreas Geiger</a></div>
           <div class="pub-venue">International Conference on 3D Vision (3DV), 2026 <span class="badge-oral">Oral</span></div>
           <div class="pub-links"><a href="https://baranowskibrt.github.io/conegs/" target="_blank" rel="noopener">Project Page</a> · <a href="https://arxiv.org/pdf/2511.06810" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/baranowskibrt/conegs" target="_blank" rel="noopener">Code</a></div>
+        </div>
+      </article>
+
+      <h3 class="pub-group">Co-authored</h3>
+      <article class="pub">
+        <div class="thumb">
+          <img src="assets/vid/headanything_poster.jpg" alt="Head Anything">
+          <video muted loop playsinline preload="none" poster="assets/vid/headanything_poster.jpg">
+            <source src="assets/vid/headanything_hover.webm" type="video/webm">
+            <source src="assets/vid/headanything_hover.mp4" type="video/mp4">
+          </video>
+          <span class="badge"></span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-title"><a href="https://kocasariumut.github.io/HeadAnything/" target="_blank" rel="noopener">Head Anything: Correspondence-Guided Joint Generation of 3D Heads from Few Images</a></div>
+          <div class="pub-authors"><a href="https://kocasariumut.github.io/" target="_blank" rel="noopener">Umut Kocasarı</a>, <span class="me">Bartłomiej Baranowski</span>, <a href="https://scholar.google.com/citations?user=9qqtzK4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Richard Shaw</a>, <a href="https://scholar.google.com/citations?user=oLWr6EwAAAAJ&amp;hl=en" target="_blank" rel="noopener">Eduardo Pérez-Pellitero</a>, <a href="https://niessnerlab.org/members/matthias_niessner/profile.html" target="_blank" rel="noopener">Matthias Nießner</a></div>
+          <div class="pub-venue">arXiv preprint, 2026</div>
+          <div class="pub-links"><a href="https://kocasariumut.github.io/HeadAnything/" target="_blank" rel="noopener">Project Page</a> · <a href="https://arxiv.org/abs/2611.31143" target="_blank" rel="noopener">Paper</a> · <a href="https://youtu.be/EQm6y_Z0Frk" target="_blank" rel="noopener">Video</a></div>
         </div>
       </article>
 
